@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#151 Blackjack - Beginner</title><link rel="stylesheet" href="style.css"></head><body>
+<header><svg width="54" height="54" viewBox="0 0 54 54" aria-hidden="true"><rect x="6" y="8" width="28" height="40" rx="4" fill="#fff" transform="rotate(-8 20 28)"/><rect x="22" y="8" width="28" height="40" rx="4" fill="#fff" transform="rotate(8 36 28)"/><text x="36" y="30" text-anchor="middle" font-size="18" font-weight="900" fill="#1a1a1a">A</text><text x="36" y="45" text-anchor="middle" font-size="15" fill="#1a1a1a">&#9824;</text></svg>
+<div><h1>#151 Blackjack</h1><p>Beginner &middot; Beat the dealer to 21</p></div></header>
+<main>
+<div class="bank"><span class="pill">Balance: <span id="balance"></span> chips</span><span class="pill">Bet: <span id="bet"></span></span><span class="pill">Wins: <span id="wins"></span> / Losses: <span id="losses"></span></span></div>
+<div class="table">
+<h2>Dealer <span class="score" id="dealerScore"></span></h2><div class="hand" id="dealerHand"></div>
+<p class="msg" id="msg" role="status"></p>
+<h2>You <span class="score" id="playerScore"></span></h2><div class="hand" id="playerHand"></div>
+<div class="chips" id="chips">
+<button class="chip" data-bet="10" style="background:#2471a3">10</button>
+<button class="chip" data-bet="25" style="background:#1d7a3a">25</button>
+<button class="chip" data-bet="50" style="background:#c0392b">50</button>
+<button class="chip" data-bet="100" style="background:#1a1a1a">100</button>
+</div>
+<div class="controls">
+<button class="gold" id="dealBtn">Deal</button>
+<button class="white" id="hitBtn" disabled>Hit</button>
+<button class="white" id="standBtn" disabled>Stand</button>
+<button class="white" id="doubleBtn" disabled>Double</button>
+<button class="red" id="resetBtn">Reset bankroll</button>
+</div></div>
+<p class="rules">Dealer stands on all 17s. Blackjack pays 3:2. Double: one card only, bet doubled. No split, insurance, or surrender. Play money only - balance saved in your browser.</p>
+</main><footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script>
+</body></html>

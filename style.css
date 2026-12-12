@@ -1,0 +1,23 @@
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#0b3d24;color:#f5f0e6}
+header{max-width:900px;margin:auto;padding:24px 18px 4px;display:flex;gap:14px;align-items:center}
+h1{margin:0;font-size:clamp(26px,5vw,42px)}header p{margin:4px 0;color:#bcd8c6}
+main{max-width:900px;margin:auto;padding:16px 18px 30px}
+.table{background:#10663c;border:10px solid #5d3d20;border-radius:24px;padding:24px;box-shadow:inset 0 0 60px rgba(0,0,0,.35)}
+h2{margin:10px 0 8px;font-size:17px;text-transform:uppercase;letter-spacing:1px;color:#d9ecd2}
+.hand{display:flex;gap:10px;flex-wrap:wrap;min-height:118px}
+.card{width:78px;height:110px;background:#fff;color:#1a1a1a;border-radius:9px;padding:8px;font-weight:900;font-size:20px;box-shadow:2px 3px 8px rgba(0,0,0,.35);position:relative}
+.card.red{color:#c0392b}.card .suit{font-size:30px;display:block;text-align:center;margin-top:14px}
+.card.back{background:repeating-linear-gradient(45deg,#8c2b2b,#8c2b2b 8px,#a83a3a 8px,#a83a3a 16px);border:4px solid #fff}
+.score{font-weight:800;background:rgba(0,0,0,.3);display:inline-block;padding:4px 12px;border-radius:999px}
+.msg{text-align:center;font-size:21px;font-weight:900;min-height:32px;margin:18px 0}
+.controls{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:14px}
+button{padding:13px 22px;border:0;border-radius:999px;font-weight:900;cursor:pointer;font-size:15px}
+button:disabled{opacity:.4;cursor:default}.gold{background:#f2c94c;color:#1a1a1a}.white{background:#fff;color:#0b3d24}.red{background:#c0392b;color:#fff}
+.chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:12px 0}
+.chip{width:62px;height:62px;border-radius:50%;border:5px dashed #fff;font-weight:900;color:#fff;cursor:pointer}
+.chip:disabled{opacity:.4;cursor:default}
+.bank{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-bottom:14px}
+.pill{background:rgba(0,0,0,.35);border-radius:999px;padding:9px 18px;font-weight:800}
+.rules{color:#bcd8c6;font-size:14px;text-align:center;line-height:1.6}
+footer{text-align:center;padding:20px;color:#9fc4ab}
+@media(max-width:560px){.card{width:62px;height:90px;font-size:17px}.table{padding:16px}}
